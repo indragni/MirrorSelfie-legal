@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — Mirror App</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --text: #1a1a1a;
+      --muted: #444;
+      --bg: #fafafa;
+      --border: #e0e0e0;
+      --accent: #0d6efd;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --text: #f2f2f2;
+        --muted: #b0b0b0;
+        --bg: #121212;
+        --border: #333;
+        --accent: #6ea8fe;
+      }
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.55;
+      max-width: 42rem;
+      margin: 0 auto;
+      padding: 1.25rem 1rem 3rem;
+      color: var(--text);
+      background: var(--bg);
+    }
+    h1 { font-size: 1.5rem; margin-top: 0; }
+    h2 { font-size: 1.1rem; margin-top: 1.75rem; }
+    p, li { color: var(--muted); }
+    a { color: var(--accent); }
+    .meta { font-size: 0.9rem; color: var(--muted); margin-bottom: 1.5rem; }
+    .card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.1rem;
+      margin-top: 1rem;
+      background: color-mix(in srgb, var(--bg) 92%, var(--text) 8%);
+    }
+    ul { padding-left: 1.25rem; }
+  </style>
+</head>
+<body>
+  <h1>Support</h1>
+  <p class="meta"><strong>Mirror App</strong><br>Indragni Solutions</p>
+
+  <p>Mirror App shows a full-screen mirror using your <strong>front camera</strong> with optional zoom, exposure, or beauty-style controls depending on your build. Grant camera access when prompted.</p>
+
+  <div class="card">
+    <p style="margin:0;"><strong>Need more help?</strong> Contact options are on <a href="https://indragnisolutions.com">indragnisolutions.com</a>. Include <strong>iOS version</strong> and device model.</p>
+  </div>
+
+  <h2>Black screen or no preview</h2>
+  <ul>
+    <li>Check iOS <strong>Settings → Privacy &amp; Security → Camera</strong> and ensure Mirror App is allowed.</li>
+    <li>Force-quit and reopen the App; restart the device if the camera was stuck by another app.</li>
+    <li>Remove cases or attachments that block the TrueDepth or front camera.</li>
+  </ul>
+
+  <h2>Low light</h2>
+  <ul>
+    <li>Use the in-app brightness or exposure controls if available.</li>
+    <li>Face a soft light source; avoid pointing the camera directly at bright lamps.</li>
+  </ul>
+
+  <h2>In-app purchases</h2>
+  <p>If your build includes optional purchases, use <strong>Restore Purchases</strong> after reinstalling with the same Apple ID.</p>
+
+  <h2>Privacy</h2>
+  <p>See the <a href="MirrorAppPrivacy.html">Privacy Policy</a> for Mirror App.</p>
+</body>
+</html>
